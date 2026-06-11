@@ -1,0 +1,14 @@
+Issue Type,Summary,Description,Priority,Sprint,Assignee
+Epic,Gestión académica,"CRUD de asignaturas, tareas y exámenes",High,Sprint 1,Saray Castillo
+Story,Crear estructura React,Configurar frontend del proyecto,High,Sprint 1,Saray Castillo
+Story,Crear backend Spring Boot,Configurar API REST inicial,High,Sprint 1,Saray Castillo
+Story,Diseñar base de datos MySQL,Crear tablas principales,High,Sprint 1,Saray Castillo
+Story,Pantalla de asignaturas,Vista para crear y listar asignaturas,High,Sprint 2,Saray Castillo
+Story,API de asignaturas,Endpoint GET/POST/DELETE de asignaturas,High,Sprint 2,Saray Castillo
+Story,Formulario de tareas,Formulario para crear tareas académicas,High,Sprint 2,Saray Castillo
+Story,API de tareas,Endpoint GET/POST/DELETE de tareas,High,Sprint 2,Saray Castillo
+Story,Gestión de exámenes,Crear y listar exámenes,Medium,Sprint 3,Saray Castillo
+Story,Dashboard de progreso,Mostrar resumen de tareas y exámenes,Medium,Sprint 3,Saray Castillo
+Story,Recomendaciones de estudio,Generar recomendaciones simples,Medium,Sprint 4,Saray Castillo
+Task,Testing funcional,Probar frontend y backend,Medium,Sprint 4,Saray Castillo
+Task,Documentación final,Preparar README y evidencias,Medium,Sprint 4,Saray Castillo
